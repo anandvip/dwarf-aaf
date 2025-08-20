@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Haryana 2025 Paddy Dwarfing Disease — Evidence Brief & Action Note</title>
+<meta name="description" content="Evidence brief for Haryana Agriculture Dept: 2025 paddy dwarfing (SRBSDV/WBPH) situation, historical context, field actions, seed storage best practices, and enterprise ideas."/>
+<style>
+  :root{
+    --bg:#0b1020; --panel:#121a33; --muted:#8ea6ff; --text:#e7ecff; --accent:#76e0a6; --accent-2:#ffd166; --danger:#ff6b6b;
+    --border:rgba(255,255,255,.08); --shadow:0 10px 30px rgba(0,0,0,.35);
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:linear-gradient(180deg,#0b1020, #0a142a 30%, #0b1020);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif}
+  a{color:var(--muted);text-decoration:none}
+  a:hover{text-decoration:underline}
+  header{
+    position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.2) blur(8px);
+    background:rgba(11,16,32,.75);border-bottom:1px solid var(--border)
+  }
+  .wrap{max-width:var(--maxw);margin:auto;padding:18px}
+  .title{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .badge{padding:3px 8px;border:1px solid var(--border);border-radius:999px;font-size:.8rem;color:#cfe3ff}
+  .cta{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{
+    background:var(--panel);border:1px solid var(--border);color:var(--text);
+    padding:10px 14px;border-radius:12px;cursor:pointer;box-shadow:var(--shadow);
+  }
+  .btn:hover{border-color:#24325e}
+  .grid{display:grid;gap:16px}
+  @media(min-width:880px){ .grid-2{grid-template-columns:1.2fr .8fr} }
+  main section{
+    background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:22px;box-shadow:var(--shadow)
+  }
+  h1{font-weight:800;letter-spacing:.2px;margin:2px 0 4px;font-size:1.6rem}
+  h2{margin:0 0 10px;font-size:1.2rem;color:#cfe3ff}
+  h3{margin:16px 0 6px;font-size:1rem;color:#d7e4ff}
+  .pill{display:inline-block;padding:2px 8px;border:1px solid var(--border);border-radius:999px;font-size:.78rem;color:#cfe3ff;margin-right:6px}
+  .key{color:var(--accent)}
+  .warn{color:var(--danger)}
+  ul{margin:8px 0 0 18px}
+  .refcard{
+    display:grid;gap:10px;grid-template-columns:24px 1fr;align-items:flex-start;
+    padding:10px;border:1px dashed var(--border);border-radius:12px;background:#0d1533
+  }
+  code,kbd{background:#0b132b;padding:2px 6px;border-radius:6px;border:1px solid var(--border);font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+  .table{width:100%;border-collapse:collapse;margin:8px 0;border:1px solid var(--border)}
+  .table th,.table td{border:1px solid var(--border);padding:8px 10px;text-align:left}
+  .table th{color:#dfe7ff;background:#0f1a39}
+  .callout{border-left:4px solid var(--accent);padding:10px 12px;background:#0f1c3a;border-radius:8px}
+  .muted{opacity:.86}
+  footer{
+    color:#cfd9ff;opacity:.9;max-width:var(--maxw);margin:40px auto;padding:10px 18px 40px;
+    border-top:1px solid var(--border)
+  }
+  details{background:#0f1a39;border:1px solid var(--border);border-radius:12px;padding:12px}
+  details[open]{background:#0f1d45}
+  summary{cursor:pointer;font-weight:600;color:#dfe7ff}
+  .flag{display:inline-flex;gap:10px;align-items:center}
+  .flag b{color:#fff}
+  .chip{display:inline-block;border:1px solid var(--border);border-radius:10px;padding:2px 8px;margin:2px 4px}
+  .printnote{font-size:.9rem;color:#bed2ff}
+  @media print{
+    header,.cta, .printnote{display:none!important}
+    body{background:#fff;color:#000}
+    main section{box-shadow:none;background:#fff;border-color:#ddd}
+    a{color:#0033cc}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap title">
+    <div>
+      <div class="badge">Evidence Brief • Public Health & Agronomy</div>
+      <h1>Haryana 2025 Paddy Dwarfing Disease (SRBSDV/WBPH)</h1>
+      <div class="muted">Decision support for district officers & research teams • Kurukshetra Division • August 2025</div>
+    </div>
+    <div class="cta">
+      <button class="btn" onclick="window.print()">🖨️ Print / Save PDF</button>
+      <button class="btn" onclick="expandAll()">▼ Expand All</button>
+      <button class="btn" onclick="collapseAll()">▲ Collapse All</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap grid grid-2" id="top">
+  <!-- LEFT column -->
+  <section>
+    <h2>Executive Snapshot</h2>
+    <div class="callout">
+      <p><b class="key">Diagnosis:</b> Field surveys and lab submissions indicate <b>Southern Rice Black-Streaked Dwarf Virus (SRBSDV)</b>, transmitted by <b>White-Backed Planthopper (WBPH)</b>, as the primary cause of severe stunting (plants ≤ one-third normal height) in non-basmati rice transplanted mid-June.</p>
+      <p class="muted">Cross-checks: 2022 North-West India episode; long-distance WBPH flights; heavy July rainfall & waterlogging aggravated losses.</p>
+    </div>
+
+    <h3>What this means now</h3>
+    <ul>
+      <li><span class="pill">Vector-borne</span> The virus is <b>not seed-borne</b>; it moves only via WBPH feeding.</li>
+      <li><span class="pill">No curative sprays</span> Focus on <b>vector suppression, sanitation, and timing</b>. Remove hot-spots; do not overspray without pest presence.</li>
+      <li><span class="pill">Compensation logic</span> Where height loss and tiller suppression are severe despite compliance with advisories, damage is <b>largely uncontrollable by farmers</b> → supports girdawari-based relief.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Quick Actions (Field)</h2>
+    <ol>
+      <li>Scout weekly: gently tilt plants; count WBPH floating on water (<span class="key">treat if 5–10 adults/plant</span> observed).</li>
+      <li>Rogue early: discard infected seedlings; in 5–20% patches, replace diseased tillers with healthy tillers.</li>
+      <li>Direct sprays to plant base <i>only when WBPH present</i>:
+        <div class="refcard">
+          <div>🧪</div>
+          <div>
+            <b>Triflumezopyrim 10% SC</b> (Pexalon) <b>235 ml/ha</b> •
+            <b>Dinotefuran 20% SG</b> (Osheen/Token) <b>200 g/ha</b> •
+            <b>Pymetrozine 50% WG</b> (Chess) <b>300 g/ha</b> •
+            <b>Flonicamid 50% WG</b> (Ulala) <b>~150 g/ha</b>.
+            <div class="muted">Rotate actives; follow state label doses and pre-harvest intervals.</div>
+          </div>
+        </div>
+      </li>
+      <li>Sanitation: clear bund weeds; destroy off-season hosts near wheat belts; uproot & bury severely stunted patches.</li>
+      <li>Timing: avoid very early (mid-June) transplanting; prefer recommended window to dodge peak WBPH.</li>
+      <li>Rule-outs: test for <b>zinc deficiency</b> when uniform yellowing/stunting appears without hopper presence.</li>
+    </ol>
+    <p class="printnote">Note: Always check the latest circulars from Dept. of Agriculture, Haryana and PAU/CCS HAU before procurement and application.</p>
+  </section>
+
+  <section>
+    <h2>Situation & History</h2>
+    <details open>
+      <summary>2025 Haryana/Doab observations</summary>
+      <ul>
+        <li>Central team identified WBPH as the SRBSDV vector in affected districts; labs engaged for confirmation.</li>
+        <li>Farmer reports: large height reduction, poor tillering; unions seeking girdawari-based compensation.</li>
+      </ul>
+      <div class="muted">Source: Hindustan Times field report and official statements.</div>
+    </details>
+
+    <details>
+      <summary>Global & past outbreaks (evidence)</summary>
+      <ul>
+        <li><b>China 2001→</b> SRBSDV first detected; by 2009 spread to 19 provinces in N. Vietnam & 9 in S. China; 42k–300k ha affected. By 2011–12, >1.2M ha impacted in China/Vietnam.</li>
+        <li><b>India 2022</b> NW India dwarfing episode recognised; advisories issued; early-June transplants hardest hit.</li>
+      </ul>
+      <div class="muted">Primary virology source: Frontiers in Microbiology review.</div>
+    </details>
+  </section>
+
+  <section>
+    <h2>Why It Happens (Technical)</h2>
+    <details open>
+      <summary>Etiology</summary>
+      <ul>
+        <li><b>SRBSDV</b> (Fijivirus; 10 dsRNA segments) → dark-green stiff leaves, excessive but unproductive tillering, shallow roots, severe stunting.</li>
+        <li><b>Vector</b>: <b>WBPH</b> transmits the virus persistently; brown/small brown planthoppers are not efficient vectors.</li>
+        <li><b>Co-factors</b>: Rice gall dwarf virus (RGDV) detected in some Indian studies; heavy rain/waterlogging amplify losses.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Not seed-borne ⇒ what to test</summary>
+      <p>SRBSDV is not seed-transmitted; focus seed testing on <b>germination, physical & genetic purity</b>, and seed-borne fungi/bacteria (not SRBSDV).</p>
+      <p class="muted">Seed health & certification services: Haryana Seeds Development Corporation (HSDC) Umri lab; Haryana State Seed Certification Agency.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>Seed Conservation & Storage — Best Practices</h2>
+    <div class="grid">
+      <div>
+        <h3>For orthodox seeds (rice/wheat)</h3>
+        <ul>
+          <li>Dry to ~<b>8% moisture</b> (10–12% for short term).</li>
+          <li>Store cool <b>0–15 °C</b>, RH &lt; 50%; keep “seed moisture + RH ≤ 80”.</li>
+          <li>Use airtight containers; clean, rodent/insect-proof rooms; keep off the floor and away from walls.</li>
+          <li>Label lots (variety, source, harvest date). Inspect periodically for pests & moisture.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Genebank standards & local options</h3>
+        <ul>
+          <li><b>ICAR-NBPGR National Genebank</b> (New Delhi) conserves seeds at −18 °C; supports safety duplication.</li>
+          <li><b>Community Seed Banks</b>: borrow-and-return systems for landraces; useful for resilience & local adaptation.</li>
+        </ul>
+      </div>
+    </div>
+    <table class="table" aria-label="Storage rules quick check">
+      <thead><tr><th>Rule</th><th>Target</th></tr></thead>
+      <tbody>
+        <tr><td>Seed moisture</td><td>≈ 8% (paddy seed)</td></tr>
+        <tr><td>Store temp</td><td>0–15 °C (room); −18 °C (long-term genebank)</td></tr>
+        <tr><td>Relative humidity</td><td>&lt; 50%</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Enterprise Ideas (Haryana)</h2>
+    <ul>
+      <li><b>Seed processing & storage service</b> (cleaning, drying, grading, hermetic storage) for co-ops & FPOs.</li>
+      <li><b>Accredited seed-testing lab</b> for germination & varietal purity; add molecular ID/virus indexing for differentiation.</li>
+      <li><b>Community Seed Bank hub</b> with documentation/training; safety-duplicate with NBPGR.</li>
+      <li><b>IPM service</b>—WBPH monitoring & threshold-based supply; zinc-deficiency soil checks to avoid misdiagnosis.</li>
+    </ul>
+    <div class="muted">Compliance: Seeds Act/Rules, National Seeds Policy; work with HSDC/HSSCA and CCS HAU.</div>
+  </section>
+
+  <!-- RIGHT column (links & annexes) -->
+  <section>
+    <h2>Annex A — Field Protocols</h2>
+    <details open>
+      <summary>WBPH Scouting (10-minute loop per field)</summary>
+      <ol>
+        <li>Pick 10 random spots; at each spot gently tilt 10 plants; count hoppers on water surface.</li>
+        <li>Record average adults/plant; if <b>≥5–10</b>, plan one labelled spray; re-check in 72–96 hours.</li>
+        <li>Direct nozzle to stem base; avoid broadleaf/weed drifts; keep logs (date, area, product, dose).</li>
+      </ol>
+    </details>
+    <details>
+      <summary>Spray Notes & Resistance Management</summary>
+      <ul>
+        <li>Rotate modes of action; avoid consecutive same-MOA applications.</li>
+        <li>Follow PHI, PPE and water-volume labels (typ. ~200 L/acre for listed actives).</li>
+        <li>Stop spraying when WBPH counts fall below threshold.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section>
+    <h2>Annex B — Source Links (open in new tab)</h2>
+    <div class="refcard"><div>📰</div><div>
+      Hindustan Times (Chandigarh): <a target="_blank" rel="noopener" href="https://www.hindustantimes.com/cities/chandigarh-news/paddy-farmers-grapple-with-dwarf-virus-seek-compensation-for-crop-loss-101754594897341.html">Paddy farmers grapple with dwarf virus…</a>
+    </div></div>
+    <div class="refcard"><div>📘</div><div>
+      Frontiers in Microbiology (Review): <a target="_blank" rel="noopener" href="https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2013.00270/full">SRBSDV: WBPH-transmitted fijivirus threatening rice production</a>
+    </div></div>
+    <div class="refcard"><div>🏛️</div><div>
+      ICAR advisory (mirrored): <a target="_blank" rel="noopener" href="https://global-agriculture.com/india-region/advisory-for-stunted-growth-of-paddy-crop/">Advisory for stunted growth of paddy crop</a>
+    </div></div>
+    <div class="refcard"><div>🎓</div><div>
+      Drishti IAS: <a target="_blank" rel="noopener" href="https://www.drishtiias.com/daily-news-analysis/paddy-dwarfing">Paddy Dwarfing — context & notes</a>
+    </div></div>
+    <div class="refcard"><div>🌾</div><div>
+      HSDC (Haryana): <a target="_blank" rel="noopener" href="https://haryanaseeds.org.in/quality-control">Quality Control & Seed Testing (Umri)</a>
+    </div></div>
+    <div class="refcard"><div>📦</div><div>
+      TNAU Agritech (storage): <a target="_blank" rel="noopener" href="https://agritech.tnau.ac.in/seed/seed_storage.html">Seed Storage Guidelines</a>
+    </div></div>
+    <div class="refcard"><div>🧰</div><div>
+      Geeta University (overview): <a target="_blank" rel="noopener" href="https://blog.geetauniversity.edu.in/seed-storage-principles-methods-and-modern-practices/">Seed Storage: Principles & Practices</a>
+    </div></div>
+    <div class="refcard"><div>🇮🇳</div><div>
+      Seednet India (policy context): <a target="_blank" rel="noopener" href="https://seednet.gov.in/Material/IndianSeedSector/IntroductiontoSeedSector.aspx">Introduction to the Indian Seed Sector</a>
+    </div></div>
+  </section>
+
+  <section>
+    <h2>Notes for Relief & Policy Teams</h2>
+    <ul>
+      <li><b>Attribution:</b> Vector-borne viral stunting with rapid spread across blocks aligns with prior East Asia epidemics; supports classification as <i>extraordinary biotic stress</i>.</li>
+      <li><b>Verification:</b> Use WBPH counts + height/tiller suppression maps + compliant practice logs to trigger compensation slabs.</li>
+      <li><b>Risk reduction:</b> Communicate sowing-window guidance; strengthen weed host control between wheat–rice seasons; district-level WBPH monitoring dashboard.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>document put together by <b>Vipul Anand</b> of <b>Anand Agro Farms (AAF)</b>.
+    <a target="_blank" rel="noopener" href="https://aaf.vipulanand.in/complete/">https://aaf.vipulanand.in/complete/</a><br/>
+    Kurukshetra, Pehowa Tehsil — Kherishishgran — Khewat 64<br/>
+    Google Maps: <a target="_blank" rel="noopener"
+    href="https://www.google.com/maps/search/?api=1&query=Anand%20Agro%20Farms%20Pehowa">Anand Agro Farms (Pehowa)</a>
+  </p>
+</footer>
+
+<script>
+  // Expand/collapse utilities
+  function expandAll(){ document.querySelectorAll('details').forEach(d=>d.open=true); }
+  function collapseAll(){ document.querySelectorAll('details').forEach(d=>d.open=false); }
+  // Ensure all links open new tab (defensive)
+  (function(){
+    document.querySelectorAll('a[href]').forEach(a=>{
+      a.setAttribute('target','_blank'); a.setAttribute('rel','noopener');
+    });
+  })();
+</script>
+</body>
+</html>
